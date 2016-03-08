@@ -12,4 +12,4 @@ Welcome to the LAMtG wiki!
 
 **Tutorials**
 
-*https://moddota.com/forums/discussion/142/getting-started-with-dota-2-modding
+* https://moddota.com/forums/discussion/142/getting-started-with-dota-2-modding

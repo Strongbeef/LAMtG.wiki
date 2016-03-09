@@ -14,3 +14,9 @@ Welcome to the LAMtG wiki!
 
 * https://moddota.com/forums/discussion/142/getting-started-with-dota-2-modding
 * https://moddota.com/forums/discussion/135/beginners-guide-to-dota-scripting
+
+**Forums**
+
+* https://moddota.com/forums/
+* https://developer.valvesoftware.com/wiki/Dota_2_Workshop_Tools
+* https://www.reddit.com/r/Dota2Modding

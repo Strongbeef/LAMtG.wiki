@@ -3,6 +3,7 @@ Welcome to the LAMtG wiki!
 **Lua Resources**
 
 * http://lua-users.org/wiki/SampleCode
+* http://www.lua.org/pil/1.html
 
 **Tools**
 
